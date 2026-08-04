@@ -1,0 +1,129 @@
+NearMe/
+│
+├── README.md
+├── LICENSE
+├── docker-compose.yml
+├── .gitignore
+├── .env.example
+│
+├── docs/
+│   ├── API.md
+│   ├── Database.md
+│   ├── Architecture.md
+│   ├── Deployment.md
+│   └── UI-UX/
+│
+├── mobile/
+│   ├── android/
+│   ├── ios/
+│   ├── lib/
+│   │   ├── app.dart
+│   │   ├── main.dart
+│   │   ├── core/
+│   │   │   ├── constants/
+│   │   │   ├── theme/
+│   │   │   ├── network/
+│   │   │   ├── services/
+│   │   │   └── widgets/
+│   │   │
+│   │   ├── features/
+│   │   │   ├── authentication/
+│   │   │   ├── onboarding/
+│   │   │   ├── home/
+│   │   │   ├── search/
+│   │   │   ├── bookings/
+│   │   │   ├── professionals/
+│   │   │   ├── messaging/
+│   │   │   ├── notifications/
+│   │   │   ├── payments/
+│   │   │   ├── wallet/
+│   │   │   ├── reviews/
+│   │   │   ├── profile/
+│   │   │   ├── settings/
+│   │   │   └── admin/
+│   │   │
+│   │   └── models/
+│   │
+│   ├── assets/
+│   │   ├── images/
+│   │   ├── icons/
+│   │   └── fonts/
+│   │
+│   └── test/
+│
+├── backend/
+│   ├── src/
+│   │   ├── main.ts
+│   │   ├── app.module.ts
+│   │   │
+│   │   ├── auth/
+│   │   ├── users/
+│   │   ├── professionals/
+│   │   ├── categories/
+│   │   ├── services/
+│   │   ├── bookings/
+│   │   ├── payments/
+│   │   ├── wallet/
+│   │   ├── reviews/
+│   │   ├── notifications/
+│   │   ├── messaging/
+│   │   ├── commissions/
+│   │   ├── maps/
+│   │   ├── reports/
+│   │   ├── uploads/
+│   │   ├── admin/
+│   │   ├── common/
+│   │   ├── middleware/
+│   │   ├── guards/
+│   │   ├── interceptors/
+│   │   └── config/
+│   │
+│   ├── prisma/
+│   │   ├── schema.prisma
+│   │   └── migrations/
+│   │
+│   └── test/
+│
+├── admin/
+│   ├── public/
+│   ├── src/
+│   │   ├── dashboard/
+│   │   ├── users/
+│   │   ├── professionals/
+│   │   ├── bookings/
+│   │   ├── payments/
+│   │   ├── reports/
+│   │   ├── disputes/
+│   │   ├── analytics/
+│   │   ├── settings/
+│   │   └── authentication/
+│   │
+│   └── components/
+│
+├── database/
+│   ├── schema.sql
+│   ├── seed.sql
+│   └── backup/
+│
+├── infrastructure/
+│   ├── nginx/
+│   ├── docker/
+│   ├── kubernetes/
+│   └── terraform/
+│
+├── scripts/
+│   ├── deploy.sh
+│   ├── backup.sh
+│   └── migrate.sh
+│
+├── integrations/
+│   ├── stripe/
+│   ├── firebase/
+│   ├── google_maps/
+│   ├── twilio/
+│   └── sendgrid/
+│
+└── monitoring/
+    ├── grafana/
+    ├── prometheus/
+    └── logs/
